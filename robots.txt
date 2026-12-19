@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://drub-store.pages.dev/sitemap.xml
