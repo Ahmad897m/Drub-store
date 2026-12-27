@@ -8,7 +8,7 @@
 
 window.WA_PHONE = '963957449482';
 window.IG_URL = 'https://www.instagram.com/darbshoes.sy';
-window.SITE_BASE = 'https://ahmad897m.github.io/Drub-store/';
+window.SITE_BASE = 'https://darbshoes.pages.dev/';
 
 function makeItem(base, count, price) {
   const photos = [];
@@ -39,22 +39,56 @@ window.CATALOG = {
         makeItem('wh-women-f1', 5),
         makeItem('wh-women-f2', 4),
         makeItem('wh-women-f3', 4),
-        makeItem('wh-women-f4', 4)
+        makeItem('wh-women-f4', 4),
+        makeItem('wh-women-f5', 4),
+        makeItem('wh-women-f6', 6),
+        makeItem('wh-women-f7', 2),
+        makeItem('wh-women-f8', 4),
+        makeItem('wh-women-f9', 2),
+        makeItem('wh-women-f10', 7),
+        makeItem('wh-women-f11', 5),
+        makeItem('wh-women-f12', 5),
+        makeItem('wh-women-f13', 3),
+        makeItem('wh-women-f14', 4),
+        makeItem('wh-women-f15', 5),
+        makeItem('wh-women-f16', 4),
+        makeItem('wh-women-f17', 4),
+        makeItem('wh-women-f19', 4),
+        makeItem('wh-women-f20', 5),
+        makeItem('wh-women-f21', 6),
+        makeItem('wh-women-f23', 6)
       ]
-    },
-    { name: 'ولادي', desc: 'متانة وراحة تدوم طوال اليوم', color: '#14120f', items: placeholderItems('wh-boys', 4, 3) },
-    { name: 'بناتي', desc: 'ألوان مرحة وتصاميم مريحة', color: '#C66B41', items: placeholderItems('wh-girls', 4, 3) },
-    { name: 'بيبي', desc: 'ناعمة وآمنة لأقدام الصغار', color: '#b8924a', items: placeholderItems('wh-baby', 4, 3) },
-    { name: 'باتيك', desc: 'خط مميز بتصاميم خاصة', color: '#3a322a', items: placeholderItems('wh-batik', 4, 3) }
+    }
   ],
   retail: [
     {
       name: 'رجالي', desc: 'أنواع محددة للبيع المفرد', color: '#2a2622',
       items: [1, 2, 3, 4, 5, 6].map(n => makeItem('rt-men-' + n, 1))
     },
-    { name: 'رياضي', desc: 'أحذية رياضية مريحة', color: '#2a2622', items: placeholderItems('rt-sport', 3, 3) },
-    { name: 'كلاسيك', desc: 'تصاميم كلاسيكية للمناسبات', color: '#b8924a', items: placeholderItems('rt-classic', 3, 3) },
-    { name: 'صيفي', desc: 'خفيفة ومريحة للصيف', color: '#C66B41', items: placeholderItems('rt-summer', 3, 3) }
+{
+      name: 'نسائي', desc: 'موديلات مفرق نسائية، الشحن لكافة المحافظات', color: '#3a322a',
+      items: [
+        makeItem('rt-women-100', 4),
+        makeItem('rt-women-101', 3),
+        makeItem('rt-women-102', 2),
+        makeItem('rt-women-103', 2),
+        makeItem('rt-women-104', 2),
+        makeItem('rt-women-105', 1),
+        makeItem('rt-women-106', 2),
+        makeItem('rt-women-107', 3),
+        makeItem('rt-women-108', 3),
+        makeItem('rt-women-110', 6),
+        makeItem('rt-women-111', 2),
+        makeItem('rt-women-112', 3),
+        makeItem('rt-women-113', 2),
+        makeItem('rt-women-114', 3),
+        makeItem('rt-women-119', 2)
+      ]
+    },
+    {
+      name: 'حقائب', desc: 'حقائب مفرق، الشحن لكافة المحافظات', color: '#b8924a',
+      items: [makeItem('rt-bags-120', 10)]
+    }
   ]
 };
 
