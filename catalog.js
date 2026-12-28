@@ -41,7 +41,6 @@ window.CATALOG = {
         makeItem('wh-women-f3', 4),
         makeItem('wh-women-f4', 4),
         makeItem('wh-women-f5', 4),
-        makeItem('wh-women-f6', 6),
         makeItem('wh-women-f7', 2),
         makeItem('wh-women-f8', 4),
         makeItem('wh-women-f9', 2),
@@ -57,6 +56,12 @@ window.CATALOG = {
         makeItem('wh-women-f20', 5),
         makeItem('wh-women-f21', 6),
         makeItem('wh-women-f23', 6)
+      ]
+    },
+    {
+      name: 'بناتي + ب ب', desc: 'موديلات بناتي وبيبي بالجملة، الشحن لكافة المحافظات', color: '#8a5a6b',
+      items: [
+        makeItem('wh-girls-f6', 5)
       ]
     }
   ],
